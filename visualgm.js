@@ -125,15 +125,12 @@ const games = [
         category: "shooting",
         game_url: "https://harshulmoon.github.io/iframes/doom.html",
         thumbnail_url: "thumbnail_assets/doom.png"
-    }
-    /*
-    ,
+    },
     {
         id: 19,
-        title: "GAME_TITLE",
-        category: "hot", // or ["hot", "action", "car", "multiplayer", "shooting", "sports"]
-        game_url: "https://example.com/game.html",
-        thumbnail_url: "thumbnail_assets/game.jpg"
+        title: "Basketball Stars",
+        category: ["hot", "sports"],
+        game_url: "https://genizymath.github.io/iframe/272-ff.html",
+        thumbnail_url: "thumbnail_assets/basketballST"
     }
-    */
 ];
