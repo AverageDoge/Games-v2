@@ -36,7 +36,13 @@
             <div id="iframe-container" class="iframe-container"></div>
         </div>
     </div>
-
+<script>
+window.addEventListener("error", e => {
+  document.body.insertAdjacentHTML("afterbegin",
+    `<pre style="background:#300;color:#fff;padding:12px;z-index:99999;position:relative;">ERROR: ${e.message} (${e.filename}:${e.lineno})</pre>`
+  );
+});
+</script>
     <script src="visualgm.js"></script>
     <script src="script.js"></script>
 </body>
