@@ -137,4 +137,3 @@ const games = [
     }
     */
 ];
-```[cite: 6]
