@@ -131,6 +131,6 @@ const games = [
         title: "Basketball Stars",
         category: ["hot", "sports"],
         game_url: "https://genizymath.github.io/iframe/272-ff.html",
-        thumbnail_url: "thumbnail_assets/basketballST"
+        thumbnail_url: "thumbnail_assets/basketballST.png"
     }
 ];
