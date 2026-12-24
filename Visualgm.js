@@ -1,0 +1,140 @@
+// Define the games array at the VERY TOP of the file
+const games = [
+    {
+        id: 1,
+        title: "Run 3",
+        category: "hot",
+        game_url: "https://harshulmoon.github.io/iframes/run3.html",
+        thumbnail_url: "thumbnail_assets/run3.png"
+    },
+    {
+        id: 2,
+        title: "Burning Rubber 5",
+        category: ["hot", "car"],
+        game_url: "https://harshulmoon.github.io/iframes/brubber.html",
+        thumbnail_url: "thumbnail_assets/burningrubber5.jpg"
+    },
+    {
+        id: 3,
+        title: "Drive Mad",
+        category: ["hot", "car"],
+        game_url: "https://harshulmoon.github.io/iframes/drivemad.html",
+        thumbnail_url: "thumbnail_assets/drivemad.jpeg"
+    },
+    {
+        id: 4,
+        title: "Five Nights at Epstein's",
+        category: "hot",
+        game_url: "https://harshulmoon.github.io/iframes/fnae.html",
+        thumbnail_url: "thumbnail_assets/fnae.jpeg"
+    },
+    {
+        id: 5,
+        title: "Retro Bowl",
+        category: ["hot", "sports"],
+        game_url: "https://harshulmoon.github.io/iframes/retrobowl.html",
+        thumbnail_url: "thumbnail_assets/retrobowl.png"
+    },
+    {
+        id: 6,
+        title: "Minecraft",
+        category: ["hot", "action"],
+        game_url: "https://harshulmoon.github.io/iframes/eaglercraft.html",
+        thumbnail_url: "thumbnail_assets/minecraft.jpeg"
+    },
+    {
+        id: 7,
+        title: "Slope",
+        category: ["hot", "action"],
+        game_url: "https://harshulmoon.github.io/iframes/slope.html",
+        thumbnail_url: "thumbnail_assets/slope.jpeg"
+    },
+    {
+        id: 8,
+        title: "Plants vs. Zombies",
+        category: ["hot", "action"],
+        game_url: "https://harshulmoon.github.io/iframes/pvz.html",
+        thumbnail_url: "thumbnail_assets/pvz.jpg"
+    },
+    {
+        id: 9,
+        title: "Jacksmith",
+        category: "action",
+        game_url: "https://harshulmoon.github.io/iframes/jacksmith.html",
+        thumbnail_url: "thumbnail_assets/jacksmith.jpeg"
+    },
+    {
+        id: 10,
+        title: "Ultrakill",
+        category: ["hot", "shooting", "action"],
+        game_url: "https://harshulmoon.github.io/iframes/ultrakillweb.html",
+        thumbnail_url: "thumbnail_assets/ultrakill.jpg"
+    },
+    {
+        id: 11,
+        title: "Happy Wheels",
+        category: ["hot", "action"],
+        game_url: "https://harshulmoon.github.io/iframes/happywheels.html",
+        thumbnail_url: "thumbnail_assets/happywheels.jpg"
+    },
+    {
+        id: 12,
+        title: "R.E.P.O",
+        category: ["hot", "action"],
+        game_url: "https://harshulmoon.github.io/iframes/repo.html",
+        thumbnail_url: "thumbnail_assets/repo.jpg"
+    },
+    {
+        id: 13,
+        title: "Plague Inc.",
+        category: "hot",
+        game_url: "https://harshulmoon.github.io/iframes/plagueinc.html",
+        thumbnail_url: "thumbnail_assets/plagueinc.jpeg"
+    },
+    {
+        id: 14,
+        title: "Bowmasters",
+        category: "action",
+        game_url: "https://rawcdn.githack.com/bubbls/youtube-playables/main/bowmasters/index.html",
+        thumbnail_url: "thumbnail_assets/bowmasters.png"
+    },
+    {
+        id: 15,
+        title: "Crossy Road",
+        category: "action",
+        game_url: "https://harshulmoon.github.io/iframes/crossyroads.html",
+        thumbnail_url: "thumbnail_assets/crossyroad.jpeg"
+    },
+    {
+        id: 16,
+        title: "Cut the Rope",
+        category: "hot",
+        game_url: "https://rawcdn.githack.com/bubbls/youtube-playables/main/cut-the-rope/index.html",
+        thumbnail_url: "thumbnail_assets/cuttherope.jpg"
+    },
+    {
+        id: 17,
+        title: "Terraria",
+        category: "action",
+        game_url: "https://rawcdn.githack.com/web-ports/terraria/main/index.html",
+        thumbnail_url: "thumbnail_assets/terraria.jpeg"
+    },
+    {
+        id: 18,
+        title: "DOOM",
+        category: "shooting",
+        game_url: "https://harshulmoon.github.io/iframes/doom.html",
+        thumbnail_url: "thumbnail_assets/doom.png"
+    }
+    /*
+    ,
+    {
+        id: 19,
+        title: "GAME_TITLE",
+        category: "hot", // or ["hot", "action", "car", "multiplayer", "shooting", "sports"]
+        game_url: "https://example.com/game.html",
+        thumbnail_url: "thumbnail_assets/game.jpg"
+    }
+    */
+];
+```[cite: 6]
