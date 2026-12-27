@@ -145,6 +145,13 @@ const games = [
         title: "Pizza Tower",
         category: ["hot", "action"],
         game_url: "https://genizymath.github.io/iframe/267-fix2.html",
-        thumbnail_url: "thumbnail_assets/kindergarten1.png"
+        thumbnail_url: "thumbnail_assets/pizzatower.png"
+    },
+    {
+        id: 22,
+        title: "Geometry Dash",
+        category: ["hot"],
+        game_url: "https://harshulmoon.github.io/iframes/geometrydash.html",
+        thumbnail_url: "thumbnail_assets/geometrydash.png"
     }
 ];
