@@ -139,5 +139,12 @@ const games = [
         category: ["hot"],
         game_url: "https://rawcdn.githack.com/genizy/web-port/main/kindergarten/1/index.html",
         thumbnail_url: "thumbnail_assets/kindergarten1.png"
+    },
+    {
+        id: 21,
+        title: "Pizza Tower",
+        category: ["hot", "action"],
+        game_url: "https://genizymath.github.io/iframe/267-fix2.html",
+        thumbnail_url: "thumbnail_assets/kindergarten1.png"
     }
 ];
