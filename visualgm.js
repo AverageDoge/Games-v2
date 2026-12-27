@@ -153,5 +153,12 @@ const games = [
         category: ["hot"],
         game_url: "https://harshulmoon.github.io/iframes/geometrydash.html",
         thumbnail_url: "thumbnail_assets/geometrydash.png"
+    },
+    {
+        id: 23,
+        title: "Tabs",
+        category: ["hot", "action"],
+        game_url: "https://rawcdn.githack.com/web-ports/tabs/main/index.html",
+        thumbnail_url: "thumbnail_assets/tabs.png"
     }
 ];
