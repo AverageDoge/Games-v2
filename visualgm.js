@@ -132,5 +132,12 @@ const games = [
         category: ["hot", "sports"],
         game_url: "https://genizymath.github.io/iframe/272-ff.html",
         thumbnail_url: "thumbnail_assets/basketballST.png"
+    },
+    {
+        id: 20,
+        title: "Kindergarden",
+        category: ["hot"],
+        game_url: "https://rawcdn.githack.com/genizy/web-port/main/kindergarten/1/index.html",
+        thumbnail_url: "thumbnail_assets/kindergarden1.png"
     }
 ];
