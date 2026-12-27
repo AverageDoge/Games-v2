@@ -135,9 +135,9 @@ const games = [
     },
     {
         id: 20,
-        title: "Kindergarden",
+        title: "Kindergarten",
         category: ["hot"],
         game_url: "https://rawcdn.githack.com/genizy/web-port/main/kindergarten/1/index.html",
-        thumbnail_url: "thumbnail_assets/kindergarden1.png"
+        thumbnail_url: "thumbnail_assets/kindergarten1.png"
     }
 ];
