@@ -160,5 +160,12 @@ const games = [
         category: ["hot", "action"],
         game_url: "https://rawcdn.githack.com/web-ports/tabs/main/index.html",
         thumbnail_url: "thumbnail_assets/tabs.png"
+    },
+    {
+        id: 24,
+        title: "Flick Goal",
+        category: ["hot", "sports"],
+        game_url: "https://rawcdn.githack.com/web-ports/tabs/main/index.html",
+        thumbnail_url: "thumbnail_assets/flickgoal.png"
     }
 ];
