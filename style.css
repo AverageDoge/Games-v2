@@ -229,3 +229,23 @@ body {
     .main-content { padding: 20px; }
     .game-grid { grid-template-columns: repeat(2, 1fr); }
 }
+/* Search Bar */
+.search-bar {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    box-sizing: border-box;
+    margin: 0 auto 25px;
+    padding: 12px 18px;
+    font-size: 16px;
+    font-family: var(--font-family);
+    color: var(--text-color);
+    background-color: var(--card-bg-color);
+    border: 1px solid #282830;
+    border-radius: 25px;
+    outline: none;
+}
+
+.search-bar:focus {
+    border-color: var(--primary-color);
+}
