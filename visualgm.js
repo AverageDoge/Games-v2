@@ -165,7 +165,7 @@ const games = [
         id: 24,
         title: "Flick Goal",
         category: ["hot", "sports"],
-        game_url: "https://rawcdn.githack.com/web-ports/tabs/main/index.html",
+        game_url: "https://rawcdn.githack.com/genizy/brainrot/main/flick-goal/index.html",
         thumbnail_url: "thumbnail_assets/flickgoal.png"
     },
     {
