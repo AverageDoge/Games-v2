@@ -167,5 +167,19 @@ const games = [
         category: ["hot", "sports"],
         game_url: "https://rawcdn.githack.com/web-ports/tabs/main/index.html",
         thumbnail_url: "thumbnail_assets/flickgoal.png"
+    },
+    {
+        id: 25,
+        title: "Madness project nexus",
+        category: ["hot", "action", "shooting"],
+        game_url: "https://genizymath.github.io/iframe/471-fix.html",
+        thumbnail_url: "thumbnail_assets/mpn.png"
+    },
+    {
+        id: 26,
+        title: "Real Flight Simulator",
+        category: ["hot"],
+        game_url: "https://rawcdn.githack.com/bubbls/UGS-Assets/main/flight%20sim/index.html",
+        thumbnail_url: "thumbnail_assets/realflightsim.png"
     }
 ];
