@@ -113,3 +113,24 @@ window.addEventListener("click", e => {
 window.addEventListener("DOMContentLoaded", () => {
     renderGrid("all");
 });
+// ── Search bar ───────────────────────────────────────────────────────────────
+
+const searchBar = document.getElementById("search-bar");
+
+// ignores caps, spaces and dots, so "repo" finds "R.E.P.O"
+const simplify = text => text.toLowerCase().replace(/[^a-z0-9]/g, "");
+
+searchBar.addEventListener("input", () => {
+    const query = simplify(searchBar.value);
+    renderGrid("all");
+
+    document.querySelectorAll(".game-tile").forEach(tile => {
+        const title = simplify(tile.querySelector(".tile-title").textContent);
+        tile.style.display = title.includes(query) ? "" : "none";
+    });
+});
+
+// clear the search when you click a category
+document.getElementById("sidebar-list").addEventListener("click", e => {
+    if (e.target.closest("a")) searchBar.value = "";
+});
